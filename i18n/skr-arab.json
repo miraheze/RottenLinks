@@ -1,11 +1,19 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"rottenlinks": "ٻاہرلے ربطاں دی حیثیت",
+	"rottenlinks-desc": "وکی تے [[Special:RottenLinks|سارے ٻاہرلے لنکاں دی حالت]] ݙکھیندے",
+	"rottenlinks-header": "ٻاہرلے لنک نتیجیاں دی نمائش بہتر کرو",
+	"rottenlinks-header-info": "تساں چُݨ سڳدو جو کیہڑے شماریات ݙکھائے ونڄن یا فی ورقہ کتنے نتیجے ݙکھائے ونڄن۔",
+	"rottenlinks-rlstatus-no-url": "{{#rl_status}} کیتے کوئی URL کائنی ݙتا ڳیا",
 	"rottenlinks-table-external": "ٻاہرلا لنک",
 	"rottenlinks-table-response": "ایچ ٹی ٹی پی جواب",
 	"rottenlinks-table-usage": "ورقے دا ورتاوا",
+	"rottenlinks-showbad": "صرف سڑے لنک ݙکھاؤ",
+	"rottenlinks-statistics": "سڑے لنک شماریات",
 	"rottenlinks-stats": "شماریات لنک ݙکھاؤ"
 }
